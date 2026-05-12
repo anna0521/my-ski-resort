@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAKUBA PEAKS — スキーリゾート</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">⛷ HAKUBA PEAKS</a>
+      <button class="nav-toggle" id="navToggle" aria-label="メニューを開く">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">ホーム</a></li>
+        <li><a href="#slopes">コース</a></li>
+        <li><a href="#facilities">施設</a></li>
+        <li><a href="#snow">雪情報</a></li>
+        <li><a href="#access">アクセス</a></li>
+        <li><a href="#contact" class="btn-nav">予約する</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="snowflakes" aria-hidden="true" id="snowflakes"></div>
+    <div class="hero-content">
+      <span class="hero-badge">2025–26 シーズン オープン中</span>
+      <h1 class="hero-title">白銀の頂へ、<br>ようこそ。</h1>
+      <p class="hero-sub">標高2,500m。360度の雪景色と最高のパウダーがあなたを待っています。</p>
+      <div class="hero-actions">
+        <a href="#slopes" class="btn btn-primary">コースを見る</a>
+        <a href="#snow" class="btn btn-outline">雪情報を確認</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>スクロール</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Snow Report Bar -->
+  <div class="snow-bar" id="snow">
+    <div class="snow-bar-inner">
+      <div class="snow-stat">
+        <span class="snow-label">積雪量（山頂）</span>
+        <span class="snow-value" id="snowDepth">320 cm</span>
+      </div>
+      <div class="snow-stat">
+        <span class="snow-label">新雪（24h）</span>
+        <span class="snow-value" id="newSnow">18 cm</span>
+      </div>
+      <div class="snow-stat">
+        <span class="snow-label">気温（山頂）</span>
+        <span class="snow-value" id="temp">-8 °C</span>
+      </div>
+      <div class="snow-stat">
+        <span class="snow-label">オープンコース</span>
+        <span class="snow-value" id="openRuns">22 / 24</span>
+      </div>
+      <div class="snow-stat">
+        <span class="snow-label">リフト稼働</span>
+        <span class="snow-value" id="lifts">12 / 13</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slopes Section -->
+  <section class="section slopes-section" id="slopes">
+    <div class="container">
+      <h2 class="section-title">コース紹介</h2>
+      <p class="section-sub">全24コース、初心者から上級者まで楽しめるバリエーション</p>
+      <div class="slopes-grid">
+        <div class="slope-card" data-level="beginner">
+          <div class="slope-icon">🟢</div>
+          <h3>初級コース</h3>
+          <p>緩やかな斜面で安心してスキルアップ。スキースクールも充実。</p>
+          <ul>
+            <li>8コース</li>
+            <li>最大斜度 15°</li>
+            <li>全長 最大 3.2 km</li>
+          </ul>
+        </div>
+        <div class="slope-card" data-level="intermediate">
+          <div class="slope-icon">🔵</div>
+          <h3>中級コース</h3>
+          <p>適度な起伏とスピード感。カービングを磨くのに最適。</p>
+          <ul>
+            <li>10コース</li>
+            <li>最大斜度 28°</li>
+            <li>全長 最大 4.8 km</li>
+          </ul>
+        </div>
+        <div class="slope-card" data-level="advanced">
+          <div class="slope-icon">🔴</div>
+          <h3>上級コース</h3>
+          <p>急斜面・コブ・ツリーランなど、エキスパートが挑む難コース。</p>
+          <ul>
+            <li>6コース</li>
+            <li>最大斜度 42°</li>
+            <li>全長 最大 6.1 km</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section class="section facilities-section" id="facilities">
+    <div class="container">
+      <h2 class="section-title">施設・サービス</h2>
+      <p class="section-sub">山の上でも、快適なひとときを</p>
+      <div class="facilities-grid">
+        <div class="facility-item">
+          <div class="facility-emoji">🏨</div>
+          <h4>ゲレンデ直結ホテル</h4>
+          <p>スキーを脱いだその場から客室へ。全120室。</p>
+        </div>
+        <div class="facility-item">
+          <div class="facility-emoji">🍜</div>
+          <h4>レストラン & カフェ</h4>
+          <p>山頂レストランを含む5店舗。地元食材を使った料理。</p>
+        </div>
+        <div class="facility-item">
+          <div class="facility-emoji">♨️</div>
+          <h4>温泉・スパ</h4>
+          <p>疲れた体を癒す天然温泉。露天風呂から雪景色を望む。</p>
+        </div>
+        <div class="facility-item">
+          <div class="facility-emoji">🎿</div>
+          <h4>レンタル & ショップ</h4>
+          <p>最新モデルのスキー・スノボをフルセットでレンタル。</p>
+        </div>
+        <div class="facility-item">
+          <div class="facility-emoji">🏫</div>
+          <h4>スキースクール</h4>
+          <p>公認インストラクターによる個人・グループレッスン。</p>
+        </div>
+        <div class="facility-item">
+          <div class="facility-emoji">🧒</div>
+          <h4>キッズパーク</h4>
+          <p>雪遊びゾーン・ソリコース付き。子ども連れも安心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Access Section -->
+  <section class="section access-section" id="access">
+    <div class="container">
+      <h2 class="section-title">アクセス</h2>
+      <div class="access-grid">
+        <div class="access-info">
+          <div class="access-item">
+            <span class="access-icon">🚆</span>
+            <div>
+              <strong>電車</strong>
+              <p>JR白馬駅より無料シャトルバス（15分）</p>
+            </div>
+          </div>
+          <div class="access-item">
+            <span class="access-icon">🚗</span>
+            <div>
+              <strong>お車</strong>
+              <p>長野ICより約60分。無料駐車場1,200台</p>
+            </div>
+          </div>
+          <div class="access-item">
+            <span class="access-icon">✈️</span>
+            <div>
+              <strong>飛行機</strong>
+              <p>松本空港より専用バスで約90分</p>
+            </div>
+          </div>
+          <div class="access-item">
+            <span class="access-icon">🕐</span>
+            <div>
+              <strong>営業時間</strong>
+              <p>8:00 — 17:00（ナイター 17:00 — 21:00）</p>
+            </div>
+          </div>
+        </div>
+        <div class="access-map">
+          <div class="map-placeholder">
+            <span>🗺</span>
+            <p>地図はこちら</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section class="section cta-section" id="contact">
+    <div class="container">
+      <h2 class="cta-title">今シーズン、頂上を目指そう。</h2>
+      <p class="cta-sub">オンライン予約でリフト券が最大20%OFF。今すぐ予約を。</p>
+      <a href="#" class="btn btn-primary btn-large">オンライン予約</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">⛷ HAKUBA PEAKS</div>
+      <p class="footer-copy">© 2025 Hakuba Peaks Ski Resort. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">プライバシーポリシー</a>
+        <a href="#">利用規約</a>
+        <a href="#">お問い合わせ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
